@@ -1,4 +1,8 @@
-# PQViewer (2Dmap)
+# PQViewer 2Dmap Legacy
+
+**Archived interface · v0.3.0**
+
+This repository preserves the last stable interface before the unified Control Panel redesign. Its scientific viewer and UI runtime are identical to the v0.3.0 release. The [Stable viewer](https://mfukudaqed.github.io/PQViewer_2Dmap/) and Develop repository are separate.
 
 **Independent scientific colormaps, contours and publication figures**
 
@@ -29,7 +33,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open http://localhost:8000/. The Demo menu offers scalar, contour, vector, tensor and multiplot examples. Load your own file by drag-and-drop or Open. Add, duplicate, delete or select plots in Plot Manager. Click the top-right gear to show or hide the Control Panel; Ctrl/Cmd-click the gear to detach it. Basic, Advanced and Expert change control visibility only. The magnifier opens function search across all detail levels.
 
-GitHub Pages: after publishing the public candidate to the repository main branch, choose Settings → Pages → GitHub Actions and run the existing Deploy PQViewer 2Dmap workflow. The public viewer is available at https://mfukudaqed.github.io/PQViewer_2Dmap/. A new local candidate is not live until deployed.
+Legacy Pages: in the Legacy repository, choose Settings → Pages → GitHub Actions and run Deploy PQViewer 2Dmap Legacy from main. Intended URL: https://mfukudaqed.github.io/PQViewer_2Dmap_Legacy/.
 
 ### Data format
 
@@ -78,3 +82,5 @@ Application code: MPL-2.0. See [LICENSE](LICENSE) and [third-party notices](THIR
 ## Live Slice and vector/tensor maps
 
 In standalone 2Dmap, choose the map component independently of glyph settings; choose magnitude-scaled or fixed vector lengths and magnitude-based or fixed colors. In paired 3DXR plugin-preview-v2-09, use Slice → Show alongside 3D or Open linked 2D plot. The same-origin viewer forwards only the sampled plane in memory, without Field2D JSON. Changes to the plane refresh the plot while preserving its appearance. PNG/PDF/CSV export becomes available when the full-resolution result arrives. Direct Cube/FieldCube loading is performed in 3DXR, not standalone 2Dmap. Physical mobile devices and XR remain unverified for this integration.
+
+Legacy retains the original v0.3.0 receiver and stable 3DXR parent-path validation. A separate Legacy-to-Legacy Live Slice launch is not part of this archive.
